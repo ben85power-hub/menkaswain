@@ -1,0 +1,316 @@
+/* ============================================================================
+   MENKA SWAIN TUITION - STYLESHEET
+   ============================================================================ */
+
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #d98989;
+  color: #111;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ============================================================================
+   HERO SECTION
+   ============================================================================ */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  min-height: 100vh;
+}
+
+.left {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.left h1 {
+  font-size: 64px;
+  letter-spacing: 4px;
+  font-weight: 300;
+}
+
+.left h2 {
+  font-size: 34px;
+  font-weight: 300;
+  margin: 20px 0 60px;
+}
+
+.left p {
+  font-size: 32px;
+  line-height: 1.5;
+  max-width: 800px;
+}
+
+.left .deg {
+  font-size: 42px;
+  font-weight: 700;
+  margin-top: 40px;
+}
+
+.right {
+  background: #d98989;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================================================
+   COURSES/CARDS SECTION
+   ============================================================================ */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.card {
+  padding: 40px;
+  min-height: 280px;
+}
+
+.card:nth-child(1) {
+  background: linear-gradient(135deg, #e8a6a6, #ececec);
+}
+
+.card:nth-child(2) {
+  background: linear-gradient(135deg, #ececec, #e8a6a6);
+}
+
+.card h3 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.card p {
+  font-size: 28px;
+  line-height: 1.5;
+}
+
+.btn-details {
+  display: inline-block;
+  margin-top: 20px;
+  background: #fff;
+  color: #e8a6a6;
+  padding: 10px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-details:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================================================
+   TESTIMONIALS SECTION
+   ============================================================================ */
+.testimonials {
+  padding: 60px;
+  background: #d27979;
+}
+
+.testimonials h2 {
+  text-align: center;
+  color: #fff;
+  font-size: 64px;
+  margin-bottom: 40px;
+}
+
+.slider {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+.slider img {
+  border-radius: 12px;
+  max-width: 250px;
+  height: auto;
+}
+
+/* ============================================================================
+   CONTACT SECTION
+   ============================================================================ */
+.contact {
+  background: #6d3434;
+  color: #fff;
+  padding: 50px;
+}
+
+.contact h2 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.icons {
+  display: flex;
+  gap: 20px;
+  font-size: 40px;
+}
+
+.icons a {
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.icons a:hover {
+  transform: scale(1.2);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #fff;
+  color: #6d3434;
+  padding: 12px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================================================
+   DETAILS PAGE
+   ============================================================================ */
+.details {
+  padding: 60px;
+  max-width: 800px;
+  margin: 0 auto;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.details h1 {
+  font-size: 48px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #6d3434;
+}
+
+.details h2 {
+  font-size: 36px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #d98989;
+}
+
+.details p {
+  font-size: 24px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+@media (max-width: 900px) {
+  .hero,
+  .cards,
+  .slider {
+    grid-template-columns: 1fr;
+  }
+
+  .left {
+    padding: 30px;
+  }
+
+  .left h1 {
+    font-size: 42px;
+  }
+
+  .left h2 {
+    font-size: 24px;
+  }
+
+  .left p {
+    font-size: 22px;
+  }
+
+  .testimonials h2,
+  .contact h2 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .left {
+    padding: 20px;
+  }
+
+  .left h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+  }
+
+  .left h2 {
+    font-size: 18px;
+    margin: 15px 0 40px;
+  }
+
+  .left p {
+    font-size: 16px;
+  }
+
+  .left .deg {
+    font-size: 28px;
+  }
+
+  .card {
+    padding: 20px;
+    min-height: auto;
+  }
+
+  .card h3 {
+    font-size: 24px;
+  }
+
+  .card p {
+    font-size: 16px;
+  }
+
+  .testimonials {
+    padding: 30px 20px;
+  }
+
+  .testimonials h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  .slider {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .contact {
+    padding: 30px 20px;
+  }
+
+  .contact h2 {
+    font-size: 32px;
+  }
+}
